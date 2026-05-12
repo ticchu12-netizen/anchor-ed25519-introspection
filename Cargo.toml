@@ -1,0 +1,23 @@
+[package]
+name = "anchor-ed25519-introspection"
+version = "0.1.0"
+edition = "2021"
+description = "Read and verify Ed25519 signatures from the Solana instructions sysvar inside your Anchor program. Pattern 2 sigverify-ix introspection."
+license = "MIT"
+repository = "https://github.com/ticchu12-netizen/anchor-ed25519-introspection"
+homepage = "https://github.com/ticchu12-netizen/anchor-ed25519-introspection"
+documentation = "https://docs.rs/anchor-ed25519-introspection"
+readme = "README.md"
+keywords = ["solana", "anchor", "ed25519", "sigverify", "attestation"]
+categories = ["cryptography", "no-std"]
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+anchor-lang = "1.0.2"
+
+[features]
+no-entrypoint = []
+no-idl = []
+idl-build = ["anchor-lang/idl-build"]
